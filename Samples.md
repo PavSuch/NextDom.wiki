@@ -7,9 +7,11 @@ The input files are divided into two subfolders, Part1 and Part2.
 ## Part1
 
 Header of Part1 files:
-`Software	Software
+```
+Software	Software
 Project Name:	SampleName_sufix
 Date/Time:	DD.MM.RRRR HH:MM:SS
 
-Index	Pos	A#(F;R)	C#(F;R)	G#(F;R)	T#(F;R)	`
+Index	Pos	A#(F;R)	C#(F;R)	G#(F;R)	T#(F;R)	
+```
 
