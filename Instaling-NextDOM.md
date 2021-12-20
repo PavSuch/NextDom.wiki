@@ -13,5 +13,7 @@ You need Administration rights
 1. Install application from [for_installation](https://github.com/PavSuch/NextDom/tree/main/Windows/for_instalation) folder
 2. Run installation wizard
 
+## Linux
+
 
 
