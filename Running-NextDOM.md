@@ -14,4 +14,6 @@
 * **Define range of Sheets**
 * **Load matrix**:  Path to the csv file created by Create Set of Thresholds application
 
+## Application run
+
 
