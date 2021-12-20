@@ -7,7 +7,7 @@ The limits were estimated using two approaches. The first approach hypothesizes 
 ## Create Set of Thresholds
 ![Homepage Set of Thresholds](https://github.com/PavSuch/NextDomSource/blob/main/TutorialPicture/Tutorial2.png)
 
-* **Load Healthy Donors Files**: Choose a folder with csv files or one xlsx file, where each  healthy donor will have one sheet.
+* **Load Healthy Donors Files**: Choose a folder with csv files or one xlsx file, where each  healthy donor will have one sheet. Format of healthy donor files must be [Part1 pattern](https://github.com/PavSuch/NextDom/blob/main/Example/Pattern/Sample_PART1_Report1.txt).
 
 * **Save as**: 
      * **xlsx** one file with results of statistics and csv file with Set of thresholds
