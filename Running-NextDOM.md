@@ -7,7 +7,7 @@ The input files are divided into two subfolders, Part1 and Part2. These subfolde
 
 The input files are divided into two subfolders, Part1 and Part2.
 
-## Part1
+### Part1
 
 Header of Part1 files:
 ```
@@ -17,7 +17,7 @@ Date/Time:	DD.MM.RRRR HH:MM:SS
 
 Index	Pos	A#(F;R)	C#(F;R)	G#(F;R)	T#(F;R)	
 ```
-## Part2
+### Part2
 Header of Part2 files:
 ```
 Software	Software
