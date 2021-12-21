@@ -16,3 +16,5 @@ The limits were estimated using two approaches. The first approach hypothesizes 
 * **Number of Normals**: Count of healthy donors to analyse. If set 0, will be use count of file in folder or sheets in xlsx file.
 
 * **Distribution charts**: LoB or LoD distribution chart with two graph (transition or transversion confusion)
+
+## Run Set of Thresholds Application
