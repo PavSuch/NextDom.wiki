@@ -4,4 +4,4 @@ The software was originally developed as a tool for processing of the results fr
 
 NextGene finds single nucleotide variations (SNVs), but without application of any experimentally set threshold. NextDOM connects the NextGene outputs and your own threshold data set.
 
-How to create threshold dataset is describe [here](https://github.com/PavSuch/NextDom/wiki/Create-Set-of-Thresholds)
+How to create threshold dataset is describe [here.](https://github.com/PavSuch/NextDom/wiki/Create-Set-of-Thresholds)
