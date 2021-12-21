@@ -1,4 +1,4 @@
-## Formatting Sequences Data
+## How to Prepare Data for NextDOM
 For correct analysis of sequencing data, it is necessary to follow the file format for individual samples. For each sample to be analysed you need to create Part1 file and Part2 file. See [Pattern](https://github.com/PavSuch/NextDom/tree/main/Example/Pattern) for input files.
 
 The input files are divided into two subfolders, Part1 and Part2. These subfolders contain files from all of your samples.
