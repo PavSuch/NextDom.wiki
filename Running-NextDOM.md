@@ -5,8 +5,6 @@ The input files are divided into two subfolders, Part1 and Part2. These subfolde
 
 
 
-The input files are divided into two subfolders, Part1 and Part2.
-
 ### Part1
 
 Header of Part1 files:
