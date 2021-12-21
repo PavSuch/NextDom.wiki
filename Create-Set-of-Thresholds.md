@@ -11,7 +11,7 @@ The limits were estimated using two approaches. The first approach hypothesizes 
 
 * **Save as**: 
      * **xlsx** one file with results of statistics and csv file with Set of thresholds
-     * **csv** five files with results of statistics 
+     * **csv** five files with results of statistics including file with Set of thresholds.
 
 * **Number of Normals**: Count of healthy donors to analyse. If set 0, will be use count of file in folder or sheets in xlsx file.
 
