@@ -1,7 +1,7 @@
 
 The Set of Thresholds for each position depends on the chemistry used, the sequencer and the individual errors. Therefore, it is necessary to create an individual set of thresholds based on the sequencing of healthy donors on the basis of which the natural background is defined. Using the sequences of healthy donors you can determine LoB, LoD and LoQ. 
 
-The limits were estimated using two approaches. The first approach hypothesizes that the change of each specific nucleotide happens regardless of its position in the amplicon. The second approach hypothesizes that some positions in the sequenced region are more error prone than others. To set the LoQ calculation, the group of samples with known levels of BCR-ABL1 mutations and samples with un-mutated BCR-ABL1 were analysed. LoQs were set as a fivefold the LoDs.
+The limits were estimated using two approaches. The first approach hypothesizes that the change of each specific nucleotide happens regardless of its position in the amplicon. The second approach hypothesizes that some positions in the sequenced region are more error prone than others. To set the LoQ calculation, the group of samples with known levels of BCR::ABL1 mutations and samples with un-mutated BCR::ABL1 were analysed. LoQs were set as a fivefold the LoDs.
 
 
 ## Create Set of Thresholds
