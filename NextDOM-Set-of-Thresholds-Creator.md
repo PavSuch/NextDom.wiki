@@ -1,7 +1,7 @@
 NextDOM Set of Thresholds Creator program is a part of NextDOM 2.0 software and calculates individual thresholds for each nucleotide position based on the sequencing data of healthy donors. Sequencing data of healthy donors can be prepared in an excel file or as text files with defined structure. The output of the program is also either an excel file or multiple CSV files with thresholds. The individual files contain LoB (limits of blank), LoD (limits of detection), LoQ (limits of quantification) values. The graph that are displayed after calculating the thresholds show the difference between the limits for each position and the limits overall for both types od substitutions (transversion, transition).
 
 
-##Calculating Algorithm
+## Calculating Algorithm
 
 The DNA sequence region containing more than 1000 reads is necessary to calculate the thresholds. Poor read quality often occurs at the beginning and end of sequencing and must be eliminated. The reads of each nucleotide position are normalized to 3000 reads and the individual thresholds are calculated at the significance level (p-value=0.05).
 
